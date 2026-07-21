@@ -21,7 +21,7 @@ editions:
 - short: J
 assets:
   parts:
-  - {seq: 0, filename: KR6q0404_000.yaml, hash: 'sha256:22f7e58a69137b6732ae68f0875581e1b715d110ba8ab05cdd88b3948170dffb'}
+  - {seq: 0, filename: KR6q0404_000.yaml, hash: 'sha256:ccf8d7e073ec964c72bbeabb121a381a65386244fa069bcf84aaf42530b27974'}
   - {seq: 1, filename: KR6q0404_001.yaml, hash: 'sha256:10edd027e24a13071cd1c8251971062f5c1cbcf6e705603bcc96bcd59cff21db'}
   - {seq: 2, filename: KR6q0404_002.yaml, hash: 'sha256:070df6deb0c489d9dbace2f27aa43921e078b624b29bb6bb5191e92af0ce4b21'}
   - {seq: 3, filename: KR6q0404_003.yaml, hash: 'sha256:c004233c166f31f1a3dadb4816cbe2b86fd6e8787d0450d2ff2fe50211627fe8'}
@@ -33,7 +33,7 @@ assets:
   - {seq: 9, filename: KR6q0404_009.yaml, hash: 'sha256:82786e25400d861fa99824deacd0b1203856de2dfc90ab0723e477d40ab13fa6'}
   - {seq: 10, filename: KR6q0404_010.yaml, hash: 'sha256:e2e513113f7b3d3904395b9c8d6c7e9aa816c225a8409869ac4a5783ffbcfed4'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0404_000.markers.yaml, hash: 'sha256:bd7be17527d84d0e823997c6531454fca3bd782c3e7759f1400f660c65be4da7'}
+  - {seq: 0, role: markers, filename: assets/KR6q0404_000.markers.yaml, hash: 'sha256:99172170fd8ef31ea17bcfe9395bc00f95a7129f1ec7d102ffb74b831b9cca25'}
   - {seq: 1, role: markers, filename: assets/KR6q0404_001.markers.yaml, hash: 'sha256:03fb36970137b6650deb3072798a58c19c1ef36780b484bed9084626b1481177'}
   - {seq: 2, role: markers, filename: assets/KR6q0404_002.markers.yaml, hash: 'sha256:9984b481604023b726781d8c8eaef6c03cb98f06728dd57342d5fbac900f63d9'}
   - {seq: 3, role: markers, filename: assets/KR6q0404_003.markers.yaml, hash: 'sha256:812a2260e2b697ffd8f844ffd6f5d68247b238dd0ceda8b1c8eaa381ec205b9f'}
@@ -49,7 +49,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0404_J_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 序
@@ -59,7 +59,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0404_J_000-mulu-2
     span:
-    - front
+    - body
     - 0
     - 0
   label: 唐世濟序
@@ -69,7 +69,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0404_J_000-mulu-3
     span:
-    - front
+    - body
     - 414
     - 414
   label: 黃端伯序
@@ -79,7 +79,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0404_J_000-mulu-4
     span:
-    - front
+    - body
     - 483
     - 483
   label: 高世泰序
@@ -89,7 +89,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0404_J_000-mulu-5
     span:
-    - front
+    - body
     - 797
     - 797
   label: 黃承昊序
@@ -99,7 +99,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0404_J_000-mulu-6
     span:
-    - front
+    - body
     - 994
     - 994
   label: 譚貞默序
@@ -109,7 +109,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0404_J_000-mulu-7
     span:
-    - front
+    - body
     - 1734
     - 1734
   label: 目錄
@@ -119,7 +119,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0404_J_000-mulu-8
     span:
-    - front
+    - body
     - 1884
     - 1884
   label: 傳
@@ -1695,7 +1695,7 @@ table_of_contents:
   label: 塔銘
   type: mulu
   level: 1
-hash: sha256:cd178f3756c862bd03a00fbec30fe386bd202c24f36845f1f12a4b7d8ca33d05
+hash: sha256:ffd34326587b0c7faf7221d16a7ae34c1b07b3b3eab9cf4239588c2c68bd0093
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
